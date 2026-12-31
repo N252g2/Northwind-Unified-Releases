@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind, a Skyrim roleplay server</title>
+<meta name="description" content="A free roleplay server for Skyrim. Players rule the nine holds, fight the wars and make everything that is for sale. Get the launcher and join.">
+<meta name="theme-color" content="#101a22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Northwind, a Skyrim roleplay server">
+<meta property="og:description" content="Players rule the nine holds, fight the wars and make everything that is for sale.">
+<meta property="og:url" content="https://n252g2.github.io/Northwind-Unified-Releases/">
+<meta property="og:image" content="https://n252g2.github.io/Northwind-Unified-Releases/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-48.png" sizes="48x48"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top" id="top">
+  <a class="mark" href="#top" aria-label="Northwind, top of the page"><img src="img/logo.webp" width="961" height="230" alt="Northwind"></a>
+  <nav aria-label="Page">
+    <a href="#map">The map</a><a href="#world">The world</a><a href="#join">How to join</a><a href="#rules">Rules</a>
+    <a class="out" href="https://discord.gg/aNxyNmCTbU">Discord</a>
+  </nav>
+  <a class="btn small" data-get href="https://github.com/N252g2/Northwind-Unified-Releases/releases/latest/download/SkyrimRP.exe">Download</a>
+</header>
+
+<main id="main">
+<section class="hero">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/hero-m.webp" width="1000" height="894">
+    <source srcset="img/hero-s.webp 1440w, img/hero.webp 2560w" sizes="150vw">
+    <img src="img/hero.webp" width="2560" height="1097" alt="Two travellers with a torch walk through snow towards a walled town on a crag, under green northern lights. A dragon circles over the peaks." fetchpriority="high">
+  </picture>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="say">
+    <h1>Skyrim, ruled by its players</h1>
+    <p class="lead">Northwind is a free roleplay server. The jarl, the smith, the guard at the gate and the thief behind you are all other people.</p>
+    <div class="do">
+      <a class="btn" data-get href="https://github.com/N252g2/Northwind-Unified-Releases/releases/latest/download/SkyrimRP.exe">Download for Windows</a>
+      <a class="btn plain" href="https://discord.gg/aNxyNmCTbU">Join the Discord</a>
+    </div>
+    <p class="fine"><span id="ver">The launcher is 1.5 MB.</span> You need Skyrim Special Edition on Steam.</p>
+    <p class="fine phone">The launcher runs on Windows. Open this page on your PC to install it.</p>
+  </div>
+</section>
+
+<section class="oaths" aria-label="What makes it different">
+  <p><strong>No NPCs live in the cities.</strong> If a stall is open, a player opened it.</p>
+  <p><strong>Nobody knows your name.</strong> People see a number over your head until you introduce yourself.</p>
+  <p><strong>Your voice carries as far as it should.</strong> Whisper, talk or yell, and only people close enough hear you.</p>
+</section>
+
+<section class="land" id="map">
+  <div class="words">
+    <h2>Nine holds, 68 lands, and every border can move</h2>
+    <p>Citizens vote for their jarl. The jarl sets taxes and laws, hires guards and sells houses. Cities start small, with wild land in between, and grow by claiming it. Ten citizens have to stand on a land to take it.</p>
+    <p>This is the map from the game. Pick a hold, or a land on the map.</p>
+    <div class="holds" id="holds" role="group" aria-label="Holds"></div>
+  </div>
+  <div class="chart">
+    <div class="board" id="board">
+      <img src="img/map.webp" width="2000" height="1386" loading="lazy" alt="Map of Skyrim, drawn from the terrain of the game">
+      <svg id="lands" viewBox="0 0 2400 1663" aria-hidden="true"></svg>
+    </div>
+    <p class="told" id="told" aria-live="polite"></p>
+  </div>
+</section>
+
+<div class="world" id="world">
+<section class="tale">
+  <picture><source media="(max-width:760px)" srcset="img/war-s.webp"><img src="img/war.webp" width="1800" height="1200" loading="lazy" alt="A warrior holds a torn yellow banner on a snowy hill while a shield wall defends him."></picture>
+  <div class="words">
+    <h2>Wars are won by holding a banner</h2>
+    <p>One city declares, both cities know the hour, and everybody meets on the field. Whoever keeps the war banner standing takes the land. Lose badly enough and your city answers to somebody else, until its people rise up.</p>
+    <p>Owned land follows the law of its city. Break it and the guards come looking for you. They are players as well.</p>
+  </div>
+</section>
+
+<section class="tale flip">
+  <picture><source media="(max-width:760px)" srcset="img/market-s.webp"><img src="img/market.webp" width="1800" height="1200" loading="lazy" alt="A snowy market at dusk. A blacksmith shows a sword to a hooded buyer, a fisherman sells his catch, a farmer weighs cabbages."></picture>
+  <div class="words">
+    <h2>Everything for sale was made by someone</h2>
+    <p>There are no NPC sellers. Ore comes from a miner, bread from a cook, swords from a smith who had to learn it. The market shows what people really paid lately, and sends you to the shop that has it.</p>
+    <p>Plant fields, fish the lakes, cut wood, furnish a house, or build where nobody has built yet.</p>
+  </div>
+</section>
+
+<section class="tale">
+  <picture><source media="(max-width:760px)" srcset="img/wolf-s.webp"><img src="img/wolf.webp" width="1800" height="1200" loading="lazy" alt="A werewolf on a snowy rock looks down at a small village under a full moon."></picture>
+  <div class="words">
+    <h2>Any neighbor could be a werewolf</h2>
+    <p>A bite takes a day to turn you. Find a priest in time, and priests are players too, or wake up as something else. You choose how your wolf looks, learn by hunting, and one day you may lead the pack.</p>
+    <p>Packs and guilds can hold four places at the edges of the map, where only their own rules count.</p>
+  </div>
+</section>
+
+<section class="tale flip">
+  <picture><source media="(max-width:760px)" srcset="img/tomb-s.webp"><img src="img/tomb.webp" width="1800" height="1200" loading="lazy" alt="Three adventurers with torches stand before a huge carved stone door. Behind it an undead king sits on his throne."></picture>
+  <div class="words">
+    <h2>You may not be alone down there</h2>
+    <p>A cave can be novice, normal or hard, and that changes once it was cleared. It also gets harder the more of you go in. Barrows are larger and end with a boss.</p>
+    <p>Take longer than ten minutes and other players may follow you inside, for the treasure or for you.</p>
+  </div>
+</section>
+</div>
+
+<section class="path">
+  <div class="words">
+    <h2>You cannot be good at everything</h2>
+    <p>Choose one kind of armor and three masteries from combat, magic and the trades. The rest you need from other people. Strong magic takes about a month and is taught by players, or written down by them.</p>
+  </div>
+  <div class="menus">
+    <img src="img/path.webp" width="1500" height="924" loading="lazy" alt="The path menu in the game with seven trades: miner, woodcutter, herbalist, blacksmith, tailor, cook and relic hunter.">
+    <img src="img/board.webp" width="1500" height="924" loading="lazy" alt="The bounty board in the game with eight notes, from bandits for 65 gold to a giant for 480 gold.">
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="head">
+    <h2>How to join</h2>
+    <p>The launcher does the work. It keeps its own copy of the game, so your Skyrim, your saves and your other mods stay as they are.</p>
+  </div>
+  <img class="shot" src="img/launcher.webp" width="1080" height="640" loading="lazy" alt="The Northwind launcher with its four steps: sign in, get downloads, install, play.">
+  <ol>
+    <li><h3>Get the launcher</h3><p><a data-get href="https://github.com/N252g2/Northwind-Unified-Releases/releases/latest/download/SkyrimRP.exe">Download SkyrimRP.exe</a> and open it. Windows may warn you because it is not signed. Press More info, then Run anyway.</p></li>
+    <li><h3>Sign in</h3><p>With Steam and with Discord. You have to be in <a href="https://discord.gg/aNxyNmCTbU">our Discord</a>, and your Steam account has to own Skyrim Special Edition.</p></li>
+    <li><h3>Get the mods</h3><p>334 files from Nexus Mods, about 41 GB. With Nexus Premium they download by themselves. Without it you press the button on each page, and you can stop and go on later.</p></li>
+    <li><h3>Install and play</h3><p>One button each. Updates after that are one click.</p></li>
+  </ol>
+  <dl>
+    <div><dt>Game</dt><dd>Skyrim Special Edition on Steam, set to English</dd></div>
+    <div><dt>Space</dt><dd>About 110 GB free. 41 GB comes back when you delete the downloads</dd></div>
+    <div><dt>Accounts</dt><dd>Steam, Discord and a free Nexus Mods account</dd></div>
+    <div><dt>PC</dt><dd>Windows</dd></div>
+  </dl>
+</section>
+
+<section class="rules" id="rules">
+  <h2>Rules</h2>
+  <ul>
+    <li><b>Stay in character.</b> Speak and act as your character. Use /ooc for anything else.</li>
+    <li><b>Be decent to the person behind the character.</b> No slurs, hate or harassment, in character or out of it.</li>
+    <li><b>Let others answer.</b> Say what you try, and let them decide what happens to them.</li>
+    <li><b>Fight and rob for a reason.</b> Attacking people at random is not roleplay.</li>
+    <li><b>Only use what your character knows.</b> What you read on Discord stays on Discord.</li>
+    <li><b>Let a lost fight go.</b> Do not run straight back for revenge.</li>
+    <li><b>Play fair.</b> No cheats. Report bugs instead of using them.</li>
+    <li><b>Listen to staff.</b> If you disagree, tell them calmly.</li>
+  </ul>
+</section>
+
+<section class="asks">
+  <h2>Questions</h2>
+  <details><summary>Does it cost anything?</summary><p>No. You need your own copy of Skyrim Special Edition. Nexus Premium is optional and only saves you clicks.</p></details>
+  <details><summary>The launcher says Steam hides my games</summary><p>Set Game details to Public in your Steam privacy settings, then press Try again. You can make it private again afterwards.</p></details>
+  <details><summary>I borrow Skyrim through Steam Families</summary><p>Sign in once, then ask the staff on Discord to let your account in. The launcher shows the name to give them.</p></details>
+  <details><summary>Can I still play my own Skyrim?</summary><p>Yes. Northwind lives in its own folder and never touches your game, your saves or your mod manager.</p></details>
+  <details><summary>My Skyrim is a newer version</summary><p>Northwind uses 1.6.1170. The launcher shows you how to get that version from Steam for its own copy.</p></details>
+  <details><summary>What do you store about me?</summary><p>Your public Steam number and name, and your public Discord number and name. We never see your passwords, and voice is not recorded.</p></details>
+</section>
+
+<section class="last">
+  <picture><source media="(max-width:760px)" srcset="img/dragon-s.webp"><img src="img/dragon.webp" width="1500" height="1500" loading="lazy" alt="A warrior with a torch and a sword faces a dragon on a ruined arch."></picture>
+  <div>
+    <h2>Somebody in there does not know your name yet</h2>
+    <div class="do">
+      <a class="btn" data-get href="https://github.com/N252g2/Northwind-Unified-Releases/releases/latest/download/SkyrimRP.exe">Download for Windows</a>
+      <a class="btn plain" href="https://discord.gg/aNxyNmCTbU">Join the Discord</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Northwind is a fan project. It is not made or endorsed by Bethesda Softworks or ZeniMax Media. The Elder Scrolls and Skyrim are their trademarks.</p>
+  <p>It runs on <a href="https://github.com/skyrim-multiplayer/skymp">Skyrim Multiplayer</a>. The mods belong to their authors on Nexus Mods. <a href="https://github.com/N252g2/Northwind-Unified-Releases/releases">All versions</a></p>
+</footer>
+<script src="lands.js" defer></script><script src="site.js" defer></script>
+</body>
+</html>
